@@ -1,8 +1,12 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the Infinity WIKI.
 
-## Wiki features
+## Migrating to Infinity 1.2 and higher ##
+
+* [Migrating configurations from INI files](Migrating configurations from INI files)
+
+### Wiki features
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
@@ -11,32 +15,11 @@ The wiki itself is actually a git repository, which means you can clone it, edit
 Go ahead and try:
 
 ```
+# For the BitBucket repo do:
 $ git clone https://presscrew@bitbucket.org/presscrew/infinity.git/wiki
+
+# For the GitHub repo do:
+$ git clone https://github.com/PressCrew/infinity.wiki.git
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
