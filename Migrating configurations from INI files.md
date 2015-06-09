@@ -131,3 +131,47 @@ $pos = infinity_option_get( 'myhomepage.splash-image-pos' );
 ?>
 
 ```
+
+### Overriding existing option configurations ###
+
+If you are working with an Infinity fork or child theme, you may have the need to override options which have been configured by Infinity core, or the parent theme. This is extremely easy to do!
+
+In this example we are overriding the default favicon and header logo image by hooking into the `infinity_config_loaded` action which is called immediately after Infinity has loaded all of the configuration files, but before it actually spins up the components that were defined.
+
+```php
+<?php
+
+/**
+ * Tweak some option settings after core config has been loaded.
+ */
+function my_customize_options()
+{
+	// Calling ice_register_option() with only the parameters you want to
+	// override is all you need to do in order to modify the configuration.
+	//
+	// Important:
+	// The 'group' and 'name' arguments are required and must *exactly* match
+	// the original config that you are trying to modify.
+
+	// use a custom favicon
+	ice_register_option(
+		array(
+			'group' => 'core',
+			'name' => 'custom-favicon',
+			'default_value' => 'assets/images/my-favicon.png'
+		)
+	);
+
+	// use a custom header logo
+	ice_register_option(
+		array(
+			'group' => 'header-logo',
+			'name' => 'image',
+			'default_value' => 'assets/images/my-logo.png'
+		)
+	);
+}
+add_action( 'infinity_config_loaded', 'my_customize_options' );
+
+?>
+```
