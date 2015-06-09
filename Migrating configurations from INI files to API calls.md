@@ -2,6 +2,10 @@
 
 If you are a theme developer that is migrating an Infinity theme fork, or an Infinity child theme to be compatible with version 1.2 or higher, then yes.
 
+### How do I know if I need to take action on this? ###
+
+If you edited the bundled INI configuration files, or added your own overriding INI files, you will need to convert *only the specific options you changed or overrode* to the new syntax. Don't worry, it's super easy.
+
 ### What happened to using INI files, anyways? ###
 
 Originally, INI files were chosen to make it easy for developers to add additional configurations and modify existing ones. Two things occurred that made INI files no longer a good choice for this:
