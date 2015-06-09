@@ -26,8 +26,7 @@ The following is an overview which compares the old syntax to the new syntax. Ea
 
 This is example INI syntax for a Splash Image Position option:
 
-```
-#!ini
+```ini
 
 ; The My Homepage feature is configured only once.
 [infinity-myhomepage-images]
@@ -50,9 +49,7 @@ field_options[] = "right=Right";
 
 The value of this options was previously retrieved with this API function call:
 
-```
-#!php
-
+```php
 <?php
 
 // Notice how the entire feature name had to be included (yuck)
@@ -66,8 +63,7 @@ $pos = infinity_option_get( 'infinity-myhomepage-images.splash-image-pos' );
 
 This is the PHP code which uses the ICE (Infinity Component Engine) for the Splash Image Position option:
 
-```
-#!php
+```php
 
 <?php
 
@@ -110,8 +106,7 @@ ice_register_option(
 
 The feature must be enabled using add_theme_support() as shown here:
 
-```
-#!php
+```php
 
 <?php
 
@@ -125,8 +120,7 @@ add_theme_support( 'infinity:myhomepage', 'images' );
 
 The value of the option can now be retrieved with this API function call:
 
-```
-#!php
+```php
 
 <?php
 
