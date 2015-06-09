@@ -6,7 +6,7 @@ Welcome to the Infinity WIKI.
 
 * [Migrating configurations from INI files](Migrating configurations from INI files)
 
-### Wiki features
+## Contributing to this WIKI
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
